@@ -20,6 +20,10 @@ export const countyrRoutes: Routes = [
       },
       {
         path: 'by-region',
+        component: ByRegionPageComponent,
+      },
+      {
+        path: 'by-region/:code',
         component: ByRegionPageComponent
       },
       {
